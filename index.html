@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>SecurePass Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛡️ SecurePass Analyzer</h1>
+
+        <p class="subtitle">
+            Check how secure your password is
+        </p>
+
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button onclick="togglePassword()">
+            Show / Hide
+        </button>
+
+        <button onclick="checkPassword()">
+            Check Strength
+        </button>
+
+        <h2 id="result"></h2>
+
+        <div class="bar-container">
+            <div id="strength-bar"></div>
+        </div>
+
+        <ul id="tips"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
